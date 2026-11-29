@@ -49,9 +49,9 @@ export default function EducationCertificateDivider() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 1.2 }}
-                className="relative z-10 mx-auto h-[260px] w-full max-w-[1900px] sm:h-[330px] lg:h-[400px]"
+                className="relative z-10 mx-auto h-[300px] w-full max-w-[1900px] sm:h-[360px] lg:h-[440px]"
             >
-                <EducationCertificateScene3D />
+                <EducationCertificateScene3D isDark={isDark} />
 
                 {/* Top fade */}
                 <div

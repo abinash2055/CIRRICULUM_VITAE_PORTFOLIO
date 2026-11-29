@@ -2,18 +2,22 @@ import { useState, useCallback } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import { ThemeProvider } from "./context/ThemeContext";
-import CustomCursor from "./components/layout/CustomCursor";
+
 
 import ToolsMarquee from "./components/pageDivision/ToolsMarquee"
 import ExperienceEducationDivider from "./components/pageDivision/experienceEducation/ExperienceEducationDivider";
 import EducationCertificateDivider from "./components/pageDivision/educationCertificate/EducationCertificateDivider";
 import CertificationContactDivider from "./components/pageDivision/certificateContact/CertificationContactDivider"
+import ProjectExperienceDivider from "./components/pageDivision/projectExperience/ProjectExperienceDivider";
 
+// Custom Whole Page Cursor, loading and Scrolling 
+import CustomCursor from "./components/layout/CustomCursor";
 import LoadingScreen from "./components/layout/LoadingScreen";
 import ScrollNavigation from "./components/layout/ScrollNavigation";
 
-import { ToastContainer, Bounce } from "react-toastify";
+// Toastify 
 import "react-toastify/dist/ReactToastify.css";
+import { ToastContainer, Bounce } from "react-toastify";
 
 // Section Pages
 import Navbar from "./components/layout/Navbar";
@@ -58,6 +62,7 @@ const Portfolio = () => {
           <AboutMe />
           <Skills />
           <ToolsMarquee />
+          <ProjectExperienceDivider />
           <Experience />
           <ExperienceEducationDivider />
           <Education />

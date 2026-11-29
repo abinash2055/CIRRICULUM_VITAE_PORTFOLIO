@@ -8,10 +8,7 @@ export default function CertificationContactDivider() {
     const isDark = theme === "dark";
 
     return (
-        <section
-            className={`relative isolate w-full overflow-hidden ${isDark ? "bg-[#050816]" : "bg-[#F8FAFF]"
-                }`}
-        >
+        <section className={`relative isolate w-full overflow-hidden ${isDark ? "bg-[#050816]" : "bg-[#F8FAFF]"}`} >
             {/* Background Glow */}
             <div className="pointer-events-none absolute inset-0 overflow-hidden">
                 <motion.div
