@@ -3,7 +3,6 @@ const aboutData = {
   heading: {
     eyebrow: "GET TO KNOW ME",
     title: "Beyond the Code.",
-
     highlight: "Into the Universe.",
     description:
       "A curious mind, a creative developer, and a technology enthusiast building meaningful digital experiences.",
@@ -32,7 +31,6 @@ const aboutData = {
     {
       name: "Full Stack Development",
       detail: "Modern web experiences",
-
       icon: "code",
       color: "#A855F7",
     },
@@ -40,7 +38,6 @@ const aboutData = {
     {
       name: "Python",
       detail: "Powerful backend solutions",
-
       icon: "terminal",
       color: "#22D3EE",
     },
@@ -48,7 +45,6 @@ const aboutData = {
     {
       name: "Artificial Intelligence",
       detail: "Intelligent applications",
-
       icon: "brain",
       color: "#818CF8",
     },
@@ -56,7 +52,6 @@ const aboutData = {
     {
       name: "Machine Learning",
       detail: "Learning from data",
-
       icon: "network",
       color: "#F472B6",
     },
@@ -67,7 +62,6 @@ const aboutData = {
     lines: [
       { prompt: "$ whoami", output: "Full Stack Developer" },
       { prompt: "$ specialization", output: "Python AI/ML Developer" },
-
       { prompt: "$ mission", output: "Build. Learn. Innovate." },
       { prompt: "$ current_status", output: "Exploring new possibilities..." },
     ],
@@ -79,7 +73,7 @@ const aboutData = {
 
     description:
       "I believe great technology is not just about writing code. It's about understanding problems, designing thoughtful solutions, and creating experiences that make a difference.",
-      
+
     principles: [
       "Continuous learning",
       "Creative problem-solving",
