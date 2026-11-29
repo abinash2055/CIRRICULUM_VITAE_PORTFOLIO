@@ -1,6 +1,8 @@
 
 import { useState, useEffect } from "react";
 import emailjs from "@emailjs/browser";
+import { toast } from "react-toastify";
+
 import { motion } from "framer-motion";
 import {
     Send,
@@ -13,8 +15,9 @@ import {
     LoaderCircle,
 } from "lucide-react";
 
-import { useTheme } from "../../context/ThemeContext";
-import contactData from "../../data/contact";
+import { useTheme } from "../../../context/ThemeContext";
+import contactData from "../../../data/contact";
+
 
 const ContactForm = () => {
     const { theme } = useTheme();
@@ -89,6 +92,8 @@ const ContactForm = () => {
         setIsSending(true);
         setStatus({ type: "", message: "" });
 
+        const toastId = toast.loading("Sending your message...");
+
         try {
             const templateParams = {
                 name: form.name.trim(),
@@ -109,9 +114,12 @@ const ContactForm = () => {
                 }
             );
 
-            setStatus({
+            toast.update(toastId, {
+                render: contactData.form.successMessage,
                 type: "success",
-                message: contactData.form.successMessage,
+                isLoading: false,
+                autoClose: 5000,
+                closeOnClick: true,
             });
 
             setForm({
@@ -123,9 +131,12 @@ const ContactForm = () => {
         } catch (error) {
             console.error("EmailJS error:", error);
 
-            setStatus({
+            toast.update(toastId, {
+                render: contactData.form.errorMessage,
                 type: "error",
-                message: contactData.form.errorMessage,
+                isLoading: false,
+                autoClose: 5000,
+                closeOnClick: true,
             });
         } finally {
             setIsSending(false);
@@ -274,32 +285,6 @@ const ContactForm = () => {
                     </>
                 )}
             </motion.button>
-
-            {/* Submission feedback */}
-            {status.message && (
-                <motion.div
-                    initial={{ opacity: 0, y: 8 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    role="status"
-                    aria-live="polite"
-                    className={`flex items-start gap-2 rounded-xl border p-3 text-xs leading-6 ${status.type === "success"
-                        ? isDark
-                            ? "border-emerald-400/20 bg-emerald-400/10 text-emerald-300"
-                            : "border-emerald-200 bg-emerald-50 text-emerald-700"
-                        : isDark
-                            ? "border-red-400/20 bg-red-400/10 text-red-300"
-                            : "border-red-200 bg-red-50 text-red-700"
-                        }`}
-                >
-                    {status.type === "success" ? (
-                        <CheckCircle2 size={17} className="mt-1 shrink-0" />
-                    ) : (
-                        <AlertCircle size={17} className="mt-1 shrink-0" />
-                    )}
-
-                    <span>{status.message}</span>
-                </motion.div>
-            )}
 
         </form>
     );

@@ -1,7 +1,7 @@
 
 import { Mail, MapPin, CircleDot } from "lucide-react";
-import { useTheme } from "../../context/ThemeContext";
-import contactData from "../../data/contact";
+import { useTheme } from "../../../context/ThemeContext";
+import contactData from "../../../data/contact";
 
 const ContactInfo = () => {
     const { theme } = useTheme();
@@ -34,8 +34,8 @@ const ContactInfo = () => {
                         <div
                             key={item.label}
                             className={`flex min-w-0 items-start gap-3 rounded-xl border p-4 ${isDark
-                                    ? "border-white/10 bg-white/[0.035]"
-                                    : "border-slate-200 bg-slate-50"
+                                ? "border-white/10 bg-white/[0.035]"
+                                : "border-slate-200 bg-slate-50"
                                 }`}
                         >
                             <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-violet-500/20 to-cyan-500/20 text-cyan-400">

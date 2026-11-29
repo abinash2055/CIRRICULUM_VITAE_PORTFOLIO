@@ -2,12 +2,13 @@
 import { motion } from "framer-motion";
 import { Sparkles, Globe2 } from "lucide-react";
 
-import { useTheme } from "../../context/ThemeContext";
-import contactData from "../../data/contact";
+import { useTheme } from "../../../context/ThemeContext";
+import contactData from "../../../data/contact";
 
 import ContactForm from "./ContactForm";
 import ContactInfo from "./ContactInfo";
 import Contact3DScene from "./Contact3DScene";
+
 
 const Contact = () => {
     const { theme } = useTheme();
