@@ -15,6 +15,7 @@ import {
   FaLinkedin,
   FaFacebook,
   FaInstagram,
+  FaWhatsapp,
 } from "react-icons/fa";
 
 import { useTheme } from "../../context/ThemeContext";
@@ -25,6 +26,7 @@ const socialIcons = {
   linkedin: FaLinkedin,
   facebook: FaFacebook,
   instagram: FaInstagram,
+  whatsapp: FaWhatsapp,
 };
 
 export default function Footer() {

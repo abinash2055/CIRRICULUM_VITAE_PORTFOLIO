@@ -90,6 +90,33 @@ const aboutData = {
     "3D Experiences",
     "Problem Solving",
   ],
+
+  languages: [
+    {
+      name: "Awadhi",
+      level: "Native Language",
+      percentage: 100,
+      color: "#6366F1",
+    },
+    {
+      name: "English",
+      level: "Professional Communication",
+      percentage: 85,
+      color: "#06B6D4",
+    },
+    {
+      name: "Nepali",
+      level: "National Language",
+      percentage: 100,
+      color: "#A855F7",
+    },
+    {
+      name: "Hindi",
+      level: "Conversational Communication",
+      percentage: 60,
+      color: "#F59E0B",
+    },
+  ],
 };
 
 export default aboutData;

@@ -464,6 +464,83 @@ const AboutMe = () => {
           </div>
         </motion.div>
 
+
+        {/* Language  */}
+        {/* LANGUAGES */}
+        <motion.div
+          variants={reveal}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          className={`mt-8 rounded-3xl border p-6 backdrop-blur-2xl sm:p-8 ${panel}`}
+        >
+          <div className="mb-8">
+            <div className="flex items-center gap-2 text-cyan-500">
+              <Network size={18} />
+              <span className="text-xs font-bold tracking-[0.25em]">
+                COMMUNICATION
+              </span>
+            </div>
+
+            <h3 className={`mt-3 text-2xl font-bold sm:text-3xl ${heading}`}>
+              Languages I Speak
+            </h3>
+
+            <p className={`mt-3 max-w-xl text-sm leading-7 ${muted}`}>
+              Languages that help me connect, collaborate, and communicate
+              with people from different backgrounds.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
+            {aboutData.languages.map((language, index) => (
+              <motion.div
+                key={language.name}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.12 }}
+                whileHover={{ y: -5 }}
+                className={`rounded-2xl border p-5 ${isDark
+                    ? "border-white/10 bg-white/[0.04]"
+                    : "border-slate-200 bg-white/70"
+                  }`}
+              >
+                <div className="flex items-center justify-between gap-3">
+                  <h4 className={`text-lg font-bold ${heading}`}>
+                    {language.name}
+                  </h4>
+
+                  <Sparkles
+                    size={18}
+                    style={{ color: language.color }}
+                  />
+                </div>
+
+                <p className={`mt-2 text-xs leading-6 ${muted}`}>
+                  {language.level}
+                </p>
+
+                <div className="mt-5 h-2 overflow-hidden rounded-full bg-slate-500/20">
+                  <motion.div
+                    initial={{ width: 0 }}
+                    whileInView={{ width: `${language.percentage}%` }}
+                    viewport={{ once: true }}
+                    transition={{
+                      duration: 1.2,
+                      delay: index * 0.15,
+                    }}
+                    className="h-full rounded-full"
+                    style={{ backgroundColor: language.color }}
+                  />
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </motion.div>
+
+
+
       </div>
     </section>
   );

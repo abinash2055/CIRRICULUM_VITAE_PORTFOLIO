@@ -16,6 +16,8 @@ import {
   FaInstagram,
 } from "react-icons/fa";
 
+import { BsWhatsapp } from "react-icons/bs";
+
 import { useTheme } from "../../../context/ThemeContext";
 import HeroScene from "./HeroScene";
 import heroData from "../../../data/hero";
@@ -25,6 +27,7 @@ const socialIcons = {
   linkedin: FaLinkedinIn,
   facebook: FaFacebookF,
   instagram: FaInstagram,
+  whatsapp: BsWhatsapp,
 };
 
 const positionClasses = {

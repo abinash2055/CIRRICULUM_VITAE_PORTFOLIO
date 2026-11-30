@@ -17,6 +17,7 @@ const footerData = {
         { name: "Home", href: "#home" },
         { name: "About Me", href: "#about" },
         { name: "Skills", href: "#skills" },
+        { name: "Projects", href: "#projects" },
         { name: "Experience", href: "#experience" },
         { name: "Education", href: "#education" },
         { name: "Certifications", href: "#certifications" },
@@ -48,6 +49,11 @@ const footerData = {
             name: "Instagram",
             url: "https://www.instagram.com/abin.ash_056/",
             icon: "instagram",
+        },
+        {
+            name: "WhatsApp",
+            url: "https://wa.me/9779843818328",
+            icon: "whatsapp",
         },
     ],
 

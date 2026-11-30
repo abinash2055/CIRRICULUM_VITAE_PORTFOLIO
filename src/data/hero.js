@@ -54,18 +54,23 @@ const heroData = {
         },
         {
             name: "LinkedIn",
-            href: "https://www.linkedin.com/",
+            href: "https://www.linkedin.com/in/abinashnathpandey/",
             icon: "linkedin",
         },
         {
             name: "Facebook",
-            href: "https://www.facebook.com/",
+            href: "https://www.facebook.com/abinash.nath.pandey",
             icon: "facebook",
         },
         {
             name: "Instagram",
-            href: "https://www.instagram.com/",
+            href: "https://www.instagram.com/abin.ash_056/",
             icon: "instagram",
+        },
+        {
+            name: "WhatsApp",
+            href: "https://wa.me/9779843818328",
+            icon: "whatsapp",
         },
     ],
 
