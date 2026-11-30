@@ -58,7 +58,7 @@ const aboutData = {
   ],
 
   terminal: {
-    title: "developer@abinash",
+    title: "developer@cod.abin",
     lines: [
       { prompt: "$ whoami", output: "Full Stack Developer" },
       { prompt: "$ specialization", output: "Python AI/ML Developer" },
@@ -107,8 +107,8 @@ const aboutData = {
     {
       name: "Nepali",
       level: "National Language",
-      percentage: 100,
-      color: "#A855F7",
+      percentage: 90,
+      color: "#09090a",
     },
     {
       name: "Hindi",
