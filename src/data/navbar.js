@@ -17,13 +17,12 @@ const navbarData = {
 
     // Navigation links
     navLinks: [
-        { name: "HOME", href: "#home", icon: "Home" },
         { name: "ABOUT", href: "#about", icon: "User" },
         { name: "SKILLS", href: "#skills", icon: "Code" },
         { name: "PROJECTS", href: "#projects", icon: "FolderKanban" },
         { name: "EXPERIENCE", href: "#experience", icon: "BriefcaseBusiness" },
         { name: "EDUCATION", href: "#education", icon: "GraduationCap" },
-        { name: "CERTIFICATIONS", href: "#certification", icon: "Award" },
+        { name: "CERTIFICATIONS", href: "#certifications", icon: "Award" },
         { name: "CONTACT", href: "#contact", icon: "Mail" },
     ],
 

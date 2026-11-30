@@ -5,6 +5,7 @@ import { ThemeProvider } from "./context/ThemeContext";
 
 
 import ToolsMarquee from "./components/pageDivision/ToolsMarquee";
+import AboutSkillsDivider from "./components/pageDivision/aboutSkill/AboutSkillsDivider"
 import ExperienceEducationDivider from "./components/pageDivision/experienceEducation/ExperienceEducationDivider";
 import EducationCertificateDivider from "./components/pageDivision/educationCertificate/EducationCertificateDivider";
 import CertificationContactDivider from "./components/pageDivision/certificateContact/CertificationContactDivider";
@@ -64,6 +65,7 @@ const Portfolio = () => {
         <main>
           <Hero />
           <AboutMe />
+          <AboutSkillsDivider />
           <Skills />
           <ToolsMarquee />
           <Projects />
