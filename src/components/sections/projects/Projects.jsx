@@ -15,9 +15,33 @@ import {
 
 import { FaGithub } from "react-icons/fa";
 
+import {
+    getHtmlCssProjects,
+    getReactProjects,
+    getMernStackProjects,
+    getPernStackProjects,
+    getPythonProjects,
+    getAIMLProjects,
+} from "../../../data/projects";
+
 import { useTheme } from "../../../context/ThemeContext";
-import projectsData from "../../../data/projects";
 import Project3DScene from "./Project3DScene";
+
+// --------------------------------------------------
+// GET PROJECTS FROM SEPARATE DATA FUNCTIONS
+// --------------------------------------------------
+
+const projectsByCategory = {
+    "HTML/CSS": getHtmlCssProjects(),
+    ReactJS: getReactProjects(),
+    MERN: getMernStackProjects(),
+    PERN: getPernStackProjects(),
+    Python: getPythonProjects(),
+    "AI/ML": getAIMLProjects(),
+};
+
+// Combine all projects for total count and empty-state checks
+const projectsData = Object.values(projectsByCategory).flat();
 
 // --------------------------------------------------
 // PROJECT CATEGORIES
@@ -202,39 +226,46 @@ export default function Projects() {
 
         const selectedCategories =
             activeCategory === "all"
-                ? categories.filter((category) => category.value !== "all")
+                ? categories.filter(
+                    (category) => category.value !== "all"
+                )
                 : categories.filter(
                     (category) => category.value === activeCategory
                 );
 
         return selectedCategories
             .map((category) => {
-                const categoryProjects = projectsData.filter((project) => {
-                    const matchesCategory =
-                        project.category === category.value;
+                // Get projects directly from their respective data function
+                const categoryProjects =
+                    projectsByCategory[category.value] || [];
 
-                    const searchableContent = [
-                        project.title,
-                        project.description,
-                        project.category,
-                        ...(project.technologies || []),
-                    ]
-                        .filter(Boolean)
-                        .join(" ")
-                        .toLowerCase();
+                const filteredProjects = categoryProjects.filter(
+                    (project) => {
+                        const searchableContent = [
+                            project.title,
+                            project.description,
+                            project.category,
+                            ...(project.technologies || []),
+                        ]
+                            .filter(Boolean)
+                            .join(" ")
+                            .toLowerCase();
 
-                    const matchesSearch =
-                        !query || searchableContent.includes(query);
-
-                    return matchesCategory && matchesSearch;
-                });
+                        return (
+                            !query ||
+                            searchableContent.includes(query)
+                        );
+                    }
+                );
 
                 return {
                     ...category,
-                    projects: categoryProjects,
+                    projects: filteredProjects,
                 };
             })
-            .filter((category) => category.projects.length > 0);
+            .filter(
+                (category) => category.projects.length > 0
+            );
     }, [activeCategory, searchQuery]);
 
     // Total number of projects after filtering
@@ -303,7 +334,9 @@ export default function Projects() {
             {/* Background overlays */}
             <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
                 <div
-                    className={`absolute inset-0 ${isDark ? "bg-[#050816]/55" : "bg-[#F8FAFF]/65"
+                    className={`absolute inset-0 ${isDark
+                            ? "bg-[#050816]/55"
+                            : "bg-[#F8FAFF]/65"
                         }`}
                 />
 
@@ -411,10 +444,7 @@ export default function Projects() {
                     </div>
                 </div>
 
-                {/* --------------------------------------------------
-                    CATEGORY FILTERS - SEPARATE PILL LIST
-                -------------------------------------------------- */}
-
+                {/* CATEGORY FILTERS */}
                 <motion.div
                     initial={{ opacity: 0, y: 15 }}
                     whileInView={{ opacity: 1, y: 0 }}
@@ -437,9 +467,8 @@ export default function Projects() {
                             const categoryCount =
                                 category.value === "all"
                                     ? projectsData.length
-                                    : projectsData.filter(
-                                        (project) =>
-                                            project.category === category.value
+                                    : (
+                                        projectsByCategory[category.value] || []
                                     ).length;
 
                             return (
@@ -497,16 +526,10 @@ export default function Projects() {
                     )}
                 </div>
 
-                {/* --------------------------------------------------
-                    SEPARATE CATEGORY DASHBOARD CARDS
-                -------------------------------------------------- */}
-
+                {/* CATEGORY DASHBOARD CARDS */}
                 <AnimatePresence mode="popLayout">
                     {filteredCategoryGroups.length > 0 ? (
-                        <motion.div
-                            layout
-                            className="space-y-8"
-                        >
+                        <motion.div layout className="space-y-8">
                             {filteredCategoryGroups.map(
                                 (category, categoryIndex) => {
                                     const CategoryIcon = category.icon;

@@ -77,13 +77,6 @@ export default function EducationCertificateDivider() {
                         viewport={{ once: true }}
                         transition={{ duration: 0.8, delay: 0.3 }}
                     >
-                        <p
-                            className={`text-xs font-semibold uppercase tracking-[0.35em] sm:text-sm ${isDark ? "text-cyan-300" : "text-violet-600"
-                                }`}
-                        >
-                            Beyond Learning
-                        </p>
-
                         <div
                             className={`mx-auto mt-5 inline-flex w-fit items-center justify-center rounded-full border px-5 py-2 backdrop-blur-xl ${isDark
                                 ? "border-white/10 bg-white/[0.04] text-slate-300 shadow-[0_0_30px_rgba(139,92,246,0.12)]"

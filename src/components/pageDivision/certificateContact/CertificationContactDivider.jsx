@@ -60,17 +60,6 @@ export default function CertificationContactDivider() {
 
             {/* Caption */}
             <div className="pointer-events-none absolute bottom-8 left-0 z-30 w-full text-center">
-                <motion.p
-                    initial={{ opacity: 0, y: 15 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.7 }}
-                    className={`text-xs font-bold uppercase tracking-[0.35em] ${isDark ? "text-cyan-300" : "text-violet-600"
-                        }`}
-                >
-                    From Achievement to Opportunity
-                </motion.p>
-
                 <div
                     className={`mx-auto mt-5 inline-flex w-fit items-center justify-center rounded-full border px-5 py-2 backdrop-blur-xl ${isDark
                         ? "border-white/10 bg-white/[0.04] text-slate-300 shadow-[0_0_30px_rgba(139,92,246,0.12)]"
