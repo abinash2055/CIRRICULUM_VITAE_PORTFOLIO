@@ -108,7 +108,7 @@ const aboutData = {
       name: "Nepali",
       level: "National Language",
       percentage: 90,
-      color: "#09090a",
+      color: "#19cc90",
     },
     {
       name: "Hindi",
