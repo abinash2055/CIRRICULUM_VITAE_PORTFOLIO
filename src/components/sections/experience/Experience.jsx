@@ -399,69 +399,6 @@ const Experience = () => {
                           })}
 
                         </div>
-                        {/* Company Website */}
-                        {/* {experience.companyWebsite ? (
-                          <a
-                            href={experience.companyWebsite}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="relative mt-7 inline-flex items-center gap-2 text-sm font-semibold text-violet-500 transition-colors hover:text-cyan-500"
-                          >
-                            Visit Company
-                            <ArrowUpRight className="h-4 w-4" />
-                          </a>
-                        ) : (
-                          <button
-                            onClick={() => alert("Website does not exist")}
-                            className="relative mt-7 inline-flex items-center gap-2 text-sm font-semibold text-violet-500 transition-colors hover:text-cyan-500 cursor-pointer"
-                          >
-                            Visit Company
-                            <ArrowUpRight className="h-4 w-4" />
-                          </button>
-                        )} */}
-
-                        {/* Company LinkedIn */}
-                        {/* {experience.linkedin ? (
-                          <a
-                            href={experience.linkedin}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="relative mt-3 inline-flex items-center gap-2 text-sm font-semibold text-violet-500 transition-colors hover:text-cyan-500 px-3"
-                          >
-                            Visit LinkedIn
-                            <ArrowUpRight className="h-4 w-4" />
-                          </a>
-                        ) : (
-                          <button
-                            onClick={() => alert("LinkedIn does not exist")}
-                            className="relative mt-3 inline-flex items-center gap-2 text-sm font-semibold text-violet-500 transition-colors hover:text-cyan-500 cursor-pointer px-3"
-                          >
-                            Visit LinkedIn
-                            <ArrowUpRight className="h-4 w-4" />
-                          </button>
-                        )} */}
-
-                        {/* Company Facebook */}
-                        {/* {experience.facebook ? (
-                          <a
-                            href={experience.facebook}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="relative mt-3 inline-flex items-center gap-2 text-sm font-semibold text-violet-500 transition-colors hover:text-cyan-500"
-                          >
-                            Visit Facebook
-                            <ArrowUpRight className="h-4 w-4" />
-                          </a>
-                        ) : (
-                          <button
-                            onClick={() => alert("Facebook does not exist")}
-                            className="relative mt-3 inline-flex items-center gap-2 text-sm font-semibold text-violet-500 transition-colors hover:text-cyan-500 cursor-pointer"
-                          >
-                            Visit Facebook
-                            <ArrowUpRight className="h-4 w-4" />
-                          </button>
-                        )} */}
-
                       </motion.article>
                     </div>
                   </motion.div>
