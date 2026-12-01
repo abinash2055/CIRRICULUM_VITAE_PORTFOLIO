@@ -1,15 +1,15 @@
+import { ThemeProvider } from "./context/ThemeContext";
+
 import { useState, useCallback } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import { ThemeProvider } from "./context/ThemeContext";
-
 
 import ToolsMarquee from "./components/pageDivision/ToolsMarquee";
-import AboutSkillsDivider from "./components/pageDivision/aboutSkill/AboutSkillsDivider"
-import ExperienceEducationDivider from "./components/pageDivision/experienceEducation/ExperienceEducationDivider";
-import EducationCertificateDivider from "./components/pageDivision/educationCertificate/EducationCertificateDivider";
-import CertificationContactDivider from "./components/pageDivision/certificateContact/CertificationContactDivider";
+import AboutSkillsDivider from "./components/pageDivision/aboutSkill/AboutSkillsDivider";
 import ProjectExperienceDivider from "./components/pageDivision/projectExperience/ProjectExperienceDivider";
+import ExperienceEducationDivider from "./components/pageDivision/experienceEducation/ExperienceEducationDivider";
+import CertificationContactDivider from "./components/pageDivision/certificateContact/CertificationContactDivider";
+import EducationCertificateDivider from "./components/pageDivision/educationCertificate/EducationCertificateDivider";
 
 
 // Custom Whole Page Cursor, loading and Scrolling 
@@ -25,20 +25,21 @@ import { ToastContainer, Bounce } from "react-toastify";
 
 // Section Pages
 import Navbar from "./components/layout/Navbar";
-import Hero from "./components/sections/hero/Hero";
-import AboutMe from "./components/sections/about/AboutMe";
-import Skills from "./components/sections/skills/Skills";
-import Projects from "./components/sections/projects/Projects";
-import Experience from "./components/sections/experience/Experience";
-import Education from "./components/sections/education/Education";
-import Certification from "./components/sections/certifications/Certifications";
-import Contact from "./components/sections/contact/Contact";
 import Footer from "./components/layout/Footer";
+import Hero from "./components/sections/hero/Hero";
+import Skills from "./components/sections/skills/Skills";
+import AboutMe from "./components/sections/about/AboutMe";
+import Contact from "./components/sections/contact/Contact";
+import Projects from "./components/sections/projects/Projects";
+import Education from "./components/sections/education/Education";
+import Experience from "./components/sections/experience/Experience";
+import Certification from "./components/sections/certifications/Certifications";
+
 
 // Legal Pages
+import Disclaimer from "./pages/Disclaimer";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsAndConditions from "./pages/TermsAndConditions";
-import Disclaimer from "./pages/Disclaimer";
 
 
 // Main Portfolio
@@ -57,28 +58,70 @@ const Portfolio = () => {
 
       <div className="min-h-screen overflow-x-hidden bg-[#f8f9ff] text-slate-900 transition-colors duration-500 dark:bg-[#050816] dark:text-white">
 
+        {/* Mouse Section */}
         <CustomCursor />
 
+        {/* Navbar Section */}
         <Navbar />
+
+        {/* Scroll Navigation */}
         <ScrollNavigation />
 
         <main>
+          {/* Hero Section */}
           <Hero />
+
+          {/* About Me Section */}
           <AboutMe />
-          <AboutSkillsDivider />
+
+          {/* Division */}
+          <div className="hidden sm:block">
+            <AboutSkillsDivider />
+          </div>
+
+          {/* Skills Section */}
           <Skills />
+
+          {/* Division */}
           <ToolsMarquee />
+
+          {/* Projects Section */}
           <Projects />
-          <ProjectExperienceDivider />
+
+          {/* Division */}
+          <div className="hidden sm:block">
+            <ProjectExperienceDivider />
+          </div>
+
+          {/* Experience Section */}
           <Experience />
-          <ExperienceEducationDivider />
+
+          {/* Division */}
+          <div className="hidden sm:block">
+            <ExperienceEducationDivider />
+          </div>
+
+          {/* Education Section */}
           <Education />
-          <EducationCertificateDivider />
+
+          {/* Division */}
+          <div className="hidden sm:block">
+            <EducationCertificateDivider />
+          </div>
+
+          {/* Certification Section */}
           <Certification />
-          <CertificationContactDivider />
+
+          {/* Division */}
+          <div className="hidden sm:block">
+            <CertificationContactDivider />
+          </div>
+
+          {/* Contact Section */}
           <Contact />
         </main>
 
+        {/* Navbar Section */}
         <Footer />
 
         {/* React Toastify Notifications */}
@@ -107,7 +150,10 @@ function App() {
     <ThemeProvider>
       <BrowserRouter>
 
+        {/* Mouse Section Responsive */}
         <CustomCursor />
+
+        {/* Scroll Navigation Responsive */}
         <ScrollNavigation />
 
         <Routes>

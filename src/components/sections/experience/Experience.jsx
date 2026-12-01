@@ -343,8 +343,64 @@ const Experience = () => {
                           </div>
                         )}
 
+
+                        {/* Company Links - Responsive Grid */}
+                        <div className="relative mt-7 grid grid-cols-2 gap-2 sm:grid-cols-3">
+
+                          {[
+                            {
+                              label: "Visit Company",
+                              href: experience.companyWebsite,
+                              error: "Website does not exist",
+                            },
+                            {
+                              label: "Visit LinkedIn",
+                              href: experience.linkedin,
+                              error: "LinkedIn does not exist",
+                            },
+                            {
+                              label: "Visit Facebook",
+                              href: experience.facebook,
+                              error: "Facebook does not exist",
+                            },
+                          ].map((link) => {
+                            const linkClass = `flex min-w-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border px-2 py-3 text-[10px] font-semibold transition-colors sm:text-sm ${isDark
+                              ? "border-white/10 bg-white/5 text-violet-300 hover:border-cyan-400/50 hover:bg-cyan-400/10"
+                              : "border-slate-200 bg-slate-50 text-violet-600 hover:border-violet-300 hover:bg-violet-50"
+                              }`;
+
+                            const content = (
+                              <>
+                                <span>{link.label}</span>
+                                <ArrowUpRight size={15} className="shrink-0" />
+                              </>
+                            );
+
+                            return link.href ? (
+                              <a
+                                key={link.label}
+                                href={link.href}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className={linkClass}
+                              >
+                                {content}
+                              </a>
+                            ) : (
+                              <button
+                                key={link.label}
+                                type="button"
+                                onClick={() => alert(link.error)}
+                                className={linkClass}
+                              >
+                                {content}
+                              </button>
+                            );
+                          })}
+
+                        </div>
                         {/* Company Website */}
-                        {experience.companyWebsite ? (
+                        {/* {experience.companyWebsite ? (
                           <a
                             href={experience.companyWebsite}
                             target="_blank"
@@ -362,10 +418,10 @@ const Experience = () => {
                             Visit Company
                             <ArrowUpRight className="h-4 w-4" />
                           </button>
-                        )}
+                        )} */}
 
                         {/* Company LinkedIn */}
-                        {experience.linkedin ? (
+                        {/* {experience.linkedin ? (
                           <a
                             href={experience.linkedin}
                             target="_blank"
@@ -383,10 +439,10 @@ const Experience = () => {
                             Visit LinkedIn
                             <ArrowUpRight className="h-4 w-4" />
                           </button>
-                        )}
+                        )} */}
 
                         {/* Company Facebook */}
-                        {experience.facebook ? (
+                        {/* {experience.facebook ? (
                           <a
                             href={experience.facebook}
                             target="_blank"
@@ -404,7 +460,7 @@ const Experience = () => {
                             Visit Facebook
                             <ArrowUpRight className="h-4 w-4" />
                           </button>
-                        )}
+                        )} */}
 
                       </motion.article>
                     </div>
