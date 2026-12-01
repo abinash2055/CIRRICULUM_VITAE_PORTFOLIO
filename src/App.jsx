@@ -75,7 +75,7 @@ const Portfolio = () => {
           <AboutMe />
 
           {/* Division */}
-          <div className="hidden sm:block">
+          <div className="hidden lg:block">
             <AboutSkillsDivider />
           </div>
 
@@ -89,7 +89,7 @@ const Portfolio = () => {
           <Projects />
 
           {/* Division */}
-          <div className="hidden sm:block">
+          <div className="hidden lg:block">
             <ProjectExperienceDivider />
           </div>
 
@@ -97,7 +97,7 @@ const Portfolio = () => {
           <Experience />
 
           {/* Division */}
-          <div className="hidden sm:block">
+          <div className="hidden lg:block">
             <ExperienceEducationDivider />
           </div>
 
@@ -105,7 +105,7 @@ const Portfolio = () => {
           <Education />
 
           {/* Division */}
-          <div className="hidden sm:block">
+          <div className="hidden lg:block">
             <EducationCertificateDivider />
           </div>
 
@@ -113,7 +113,7 @@ const Portfolio = () => {
           <Certification />
 
           {/* Division */}
-          <div className="hidden sm:block">
+          <div className="hidden lg:block">
             <CertificationContactDivider />
           </div>
 

@@ -145,7 +145,7 @@ export default function Navbar() {
               {title.name || logo.fallback}
             </span>
 
-            <span className="mt-0.5 max-w-full truncate whitespace-nowrap text-[8px] font-medium leading-tight text-slate-700 dark:text-white sm:text-xs lg:text-md">
+            <span className="mt-0.5 max-w-full truncate whitespace-nowrap text-[8px] font-medium leading-tight text-slate-700 dark:text-white sm:text-xs lg:text-lg">
               {title.designation} | {title.subtitle}
             </span>
 

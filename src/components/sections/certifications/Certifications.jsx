@@ -227,9 +227,12 @@ export default function Certifications() {
 
                                         {/* Certificate Image */}
                                         <div
-                                            className={`group/image relative h-52 w-full shrink-0 overflow-hidden rounded-2xl border sm:h-60 ${isDark
-                                                ? "border-white/10 bg-slate-900/60"
-                                                : "border-violet-100 bg-white/70"
+                                            className={`group/image relative shrink-0 overflow-hidden rounded-2xl border ${view === "grid"
+                                                    ? "h-52 w-full sm:h-60"
+                                                    : "h-40 w-full sm:h-36 sm:w-52 md:h-40 md:w-60"
+                                                } ${isDark
+                                                    ? "border-white/10 bg-slate-900/60"
+                                                    : "border-violet-100 bg-white/70"
                                                 }`}
                                         >
                                             {certificate.image ? (
