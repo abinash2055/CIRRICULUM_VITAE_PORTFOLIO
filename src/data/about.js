@@ -101,7 +101,7 @@ const aboutData = {
     {
       name: "English",
       level: "Professional Communication",
-      percentage: 85,
+      percentage: 80,
       color: "#06B6D4",
     },
     {
