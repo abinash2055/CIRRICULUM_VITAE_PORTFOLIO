@@ -275,7 +275,7 @@ const AboutMe = () => {
                     rotateY: 5,
                     scale: 1.025,
                   }}
-                  className={`group relative overflow-hidden rounded-3xl border p-6 backdrop-blur-xl ${panel}`}
+                  className={`group relative overflow-hidden rounded-3xl border p-6 pb-16 backdrop-blur-xl ${panel}`}
                   style={{ transformStyle: "preserve-3d" }}
                 >
                   <div
@@ -314,11 +314,24 @@ const AboutMe = () => {
                     />
                   </div>
 
-                  <ArrowUpRight
+                  {/* <ArrowUpRight
                     className="absolute bottom-6 right-6 opacity-30 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:opacity-100"
                     size={18}
                     style={{ color: technology.color }}
-                  />
+                  /> */}
+                  <div
+                    className="absolute bottom-4 right-4 flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-white/5 transition-all duration-300 group-hover:-translate-y-1 group-hover:scale-110"
+                    style={{
+                      color: technology.color,
+                      borderColor: `${technology.color}40`,
+                      backgroundColor: `${technology.color}12`,
+                    }}
+                  >
+                    <ArrowUpRight
+                      size={18}
+                      className="opacity-70 transition-opacity duration-300 group-hover:opacity-100"
+                    />
+                  </div>
                 </motion.div>
               );
             })}
@@ -502,8 +515,8 @@ const AboutMe = () => {
                 transition={{ delay: index * 0.12 }}
                 whileHover={{ y: -5 }}
                 className={`rounded-2xl border p-5 ${isDark
-                    ? "border-white/10 bg-white/[0.04]"
-                    : "border-slate-200 bg-white/70"
+                  ? "border-white/10 bg-white/[0.04]"
+                  : "border-slate-200 bg-white/70"
                   }`}
               >
                 <div className="flex items-center justify-between gap-3">
