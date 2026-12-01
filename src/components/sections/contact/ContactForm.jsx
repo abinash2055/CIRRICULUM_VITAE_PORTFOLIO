@@ -114,6 +114,11 @@ const ContactForm = () => {
                 }
             );
 
+            setStatus({
+                type: "success",
+                message: contactData.form.successMessage,
+            });
+
             toast.update(toastId, {
                 render: contactData.form.successMessage,
                 type: "success",
@@ -130,6 +135,11 @@ const ContactForm = () => {
             });
         } catch (error) {
             console.error("EmailJS error:", error);
+
+            setStatus({
+                type: "error",
+                message: contactData.form.errorMessage,
+            });
 
             toast.update(toastId, {
                 render: contactData.form.errorMessage,
@@ -285,6 +295,40 @@ const ContactForm = () => {
                     </>
                 )}
             </motion.button>
+
+            {/* Success / Error Message */}
+            {status.message && (
+                <motion.div
+                    initial={{ opacity: 0, y: 10, scale: 0.98 }}
+                    animate={{ opacity: 1, y: 0, scale: 1 }}
+                    exit={{ opacity: 0, y: -10 }}
+                    transition={{ duration: 0.3 }}
+                    className={`flex items-start gap-3 rounded-xl border p-4 ${status.type === "success"
+                        ? isDark
+                            ? "border-emerald-400/20 bg-emerald-400/10 text-emerald-300"
+                            : "border-emerald-200 bg-emerald-50 text-emerald-700"
+                        : isDark
+                            ? "border-red-400/20 bg-red-400/10 text-red-300"
+                            : "border-red-200 bg-red-50 text-red-700"
+                        }`}
+                >
+                    {status.type === "success" ? (
+                        <CheckCircle2
+                            size={20}
+                            className="mt-0.5 shrink-0"
+                        />
+                    ) : (
+                        <AlertCircle
+                            size={20}
+                            className="mt-0.5 shrink-0"
+                        />
+                    )}
+
+                    <p className="text-sm font-medium leading-relaxed">
+                        {status.message}
+                    </p>
+                </motion.div>
+            )}
 
         </form>
     );

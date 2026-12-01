@@ -86,7 +86,7 @@ const ScrollNavigation = () => {
                 whileTap={{ scale: 0.9 }}
                 aria-label="Scroll up one quarter screen"
                 title="Scroll up (¼ screen)"
-                className={buttonClass}
+                className={`${buttonClass} hidden sm:flex`}
             >
                 <span className="pointer-events-none absolute inset-0 bg-gradient-to-br from-white/20 to-transparent opacity-60" />
 
@@ -105,7 +105,7 @@ const ScrollNavigation = () => {
                 whileTap={{ scale: 0.9 }}
                 aria-label="Scroll down one quarter screen"
                 title="Scroll down (¼ screen)"
-                className={buttonClass}
+                className={`${buttonClass} hidden sm:flex`}
             >
                 <span className="pointer-events-none absolute inset-0 bg-gradient-to-br from-white/20 to-transparent opacity-60" />
 

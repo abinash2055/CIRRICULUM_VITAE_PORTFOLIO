@@ -9,7 +9,7 @@ const aboutData = {
   },
 
   profile: {
-    image: "/images/profile/Profile.png",
+    image: "/images/profile/Profile4.png",
     imageAlt: "Abinash Nath Pandey - Developer",
 
     name: "ABINASH NATH PANDEY",

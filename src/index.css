@@ -1,4 +1,16 @@
+/* 
+=============================== 
+TailwindCSS
+=============================== 
+*/
 @import "tailwindcss";
+
+
+/* 
+=============================== 
+LIGHT AND DARK THEME
+=============================== 
+*/
 
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -35,7 +47,12 @@ a {
   color: white;
 }
 
-/* Glassmorphism */
+
+/* 
+=============================== 
+GLASSMORPHISM
+=============================== 
+*/
 
 .glass {
   background: rgba(255, 255, 255, 0.06);
@@ -49,7 +66,12 @@ a {
   border-color: rgba(139, 92, 246, 0.2);
 }
 
-/* Background effects */
+
+/* 
+=============================== 
+BACKGROUND EFFECT
+=============================== 
+*/
 
 .gradient-text {
   background: linear-gradient(90deg,
@@ -67,7 +89,13 @@ a {
     0 0 60px rgba(139, 92, 246, 0.08);
 }
 
-/* Loading animation */
+
+/* 
+=============================== 
+LOADING ANIMATION
+=============================== 
+*/
+
 
 .loader-ring {
   animation: rotate 2s linear infinite;
@@ -79,7 +107,13 @@ a {
   }
 }
 
-/* Scrollbar */
+
+/* 
+=============================== 
+SCROLL BAR ANIMATION
+=============================== 
+*/
+
 
 ::-webkit-scrollbar {
   width: 7px;
@@ -90,7 +124,13 @@ a {
   border-radius: 20px;
 }
 
-/* Reduced motion support */
+
+/* 
+=============================== 
+REDUCED MOTION SUPPORT
+=============================== 
+*/
+
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -105,9 +145,11 @@ a {
 
 
 
-/* ========================================
+/* 
+========================================
    3D LIQUID GLASS CUSTOM CURSOR
-======================================== */
+========================================
+*/
 
 /* Hide default cursor on desktop */
 @media (pointer: fine) {
@@ -231,34 +273,254 @@ html.dark .liquid-cursor-orb {
   border-color: rgba(255, 255, 255, 0.55);
 }
 
-/* Toast Message */
 
-/* GlassFusion React Toastify Styling */
+
+/* 
+=============================== 
+TOAST MESSAGE
+=============================== 
+*/
+
+/* ============================================
+   GLASSFUSION - REACT TOASTIFY POPUP
+============================================ */
+
+/* --------------------------------------------
+   1. CENTER SCREEN POSITION
+-------------------------------------------- */
+
+.Toastify__toast-container--top-right {
+  position: fixed !important;
+  top: 1em !important;
+  right: 1em !important;
+  left: auto !important;
+  bottom: auto !important;
+
+  transform: none !important;
+
+  width: min(420px, calc(100vw - 32px));
+
+  z-index: 99999;
+}
+
+/* --------------------------------------------
+   2. BASE TOAST GLASS DESIGN
+-------------------------------------------- */
 
 .Toastify__toast {
-  border-radius: 16px;
-  padding: 16px;
+  position: relative;
+  overflow: hidden;
+
+  width: 100%;
+  min-height: 75px;
+
+  border-radius: 18px;
+  padding: 16px 18px;
+  margin-bottom: 12px;
+
   font-family: inherit;
-  backdrop-filter: blur(20px);
-  box-shadow: 0 12px 35px rgba(99, 102, 241, 0.15);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.6;
+
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.18),
+    0 8px 25px rgba(99, 102, 241, 0.12);
+
+  transition:
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
 }
+
+/* --------------------------------------------
+   3. SUCCESS TOAST
+-------------------------------------------- */
 
 .Toastify__toast--success {
-  border: 1px solid rgba(34, 197, 94, 0.25);
+  background: rgba(6, 78, 59, 0.92) !important;
+  color: #d1fae5 !important;
+
+  border: 1px solid rgba(34, 197, 94, 0.35);
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.2),
+    0 0 25px rgba(34, 197, 94, 0.12);
 }
+
+/* --------------------------------------------
+   4. ERROR TOAST
+-------------------------------------------- */
 
 .Toastify__toast--error {
-  border: 1px solid rgba(239, 68, 68, 0.25);
+  background: rgba(127, 29, 29, 0.92) !important;
+  color: #fee2e2 !important;
+
+  border: 1px solid rgba(239, 68, 68, 0.35);
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.2),
+    0 0 25px rgba(239, 68, 68, 0.12);
 }
+
+/* --------------------------------------------
+   5. INFO TOAST
+-------------------------------------------- */
 
 .Toastify__toast--info {
-  border: 1px solid rgba(6, 182, 212, 0.25);
+  background: rgba(8, 51, 68, 0.92) !important;
+  color: #cffafe !important;
+
+  border: 1px solid rgba(6, 182, 212, 0.35);
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.2),
+    0 0 25px rgba(6, 182, 212, 0.12);
 }
+
+/* --------------------------------------------
+   6. WARNING TOAST
+-------------------------------------------- */
+
+.Toastify__toast--warning {
+  background: rgba(120, 53, 15, 0.92) !important;
+  color: #fef3c7 !important;
+
+  border: 1px solid rgba(245, 158, 11, 0.35);
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.2),
+    0 0 25px rgba(245, 158, 11, 0.12);
+}
+
+/* --------------------------------------------
+   7. DEFAULT / LOADING TOAST
+-------------------------------------------- */
+
+.Toastify__toast--default {
+  background: rgba(49, 46, 129, 0.94) !important;
+  color: #ede9fe !important;
+
+  border: 1px solid rgba(139, 92, 246, 0.35);
+}
+
+/* --------------------------------------------
+   8. TOAST MESSAGE BODY
+-------------------------------------------- */
+
+.Toastify__toast-body {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 0;
+  margin: 0;
+
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+/* --------------------------------------------
+   9. PROGRESS BAR
+-------------------------------------------- */
+
+.Toastify__progress-bar {
+  height: 4px;
+  border-radius: 0 0 10px 10px;
+  opacity: 1;
+}
+
+/* Success progress */
 
 .Toastify__progress-bar--success {
-  background: linear-gradient(90deg, #8b5cf6, #06b6d4);
+  background: linear-gradient(90deg,
+      #8b5cf6,
+      #06b6d4,
+      #34d399);
 }
 
+/* Error progress */
+
 .Toastify__progress-bar--error {
-  background: linear-gradient(90deg, #ef4444, #f97316);
+  background: linear-gradient(90deg,
+      #ef4444,
+      #f97316);
+}
+
+/* Info progress */
+
+.Toastify__progress-bar--info {
+  background: linear-gradient(90deg,
+      #8b5cf6,
+      #06b6d4);
+}
+
+/* Warning progress */
+
+.Toastify__progress-bar--warning {
+  background: linear-gradient(90deg,
+      #f59e0b,
+      #f97316);
+}
+
+/* --------------------------------------------
+   10. CLOSE BUTTON
+-------------------------------------------- */
+
+.Toastify__close-button {
+  color: #ffffff !important;
+  opacity: 0.75;
+
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease;
+}
+
+.Toastify__close-button:hover {
+  opacity: 1;
+  transform: scale(1.15);
+}
+
+/* --------------------------------------------
+   11. HOVER EFFECT
+-------------------------------------------- */
+
+.Toastify__toast:hover {
+  box-shadow:
+    0 25px 70px rgba(0, 0, 0, 0.25),
+    0 0 30px rgba(139, 92, 246, 0.15);
+}
+
+/* --------------------------------------------
+   12. MOBILE RESPONSIVENESS
+-------------------------------------------- */
+
+@media (max-width: 480px) {
+
+  .Toastify__toast-container--top-center {
+    width: calc(100vw - 28px);
+  }
+
+  .Toastify__toast {
+    min-height: 68px;
+    padding: 14px;
+    border-radius: 15px;
+  }
+
+  .Toastify__toast-body {
+    font-size: 12px;
+  }
+}
+
+/* --------------------------------------------
+   13. REDUCED MOTION SUPPORT
+-------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .Toastify__toast {
+    transition: none !important;
+  }
 }
