@@ -207,13 +207,14 @@ const AboutMe = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
-            className={`relative min-w-0 overflow-hidden rounded-[2rem] border backdrop-blur-2xl ${panel}`}
+            className={`relative min-w-0 h-[380px] sm:h-[420px] lg:h-[460px] overflow-hidden rounded-[2rem] border backdrop-blur-2xl ${panel}`}
           >
             <div className="absolute left-6 top-6 z-10">
               <div className="flex items-center gap-2 text-xs font-semibold tracking-[0.2em] text-cyan-500">
                 <span className="h-2 w-2 animate-pulse rounded-full bg-cyan-400" />
                 {aboutData.avatar.label}
               </div>
+
               <p className={`mt-2 text-xs ${muted}`}>
                 {aboutData.avatar.caption}
               </p>
@@ -221,7 +222,7 @@ const AboutMe = () => {
 
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(168,85,247,0.17),transparent_60%)]" />
 
-            <div className="relative">
+            <div className="relative h-full w-full">
               <DeveloperAvatar3D />
             </div>
 
