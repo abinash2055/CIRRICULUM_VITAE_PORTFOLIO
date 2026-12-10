@@ -19,6 +19,8 @@ import {
   FileText,
   ArrowUpRight,
   Sparkles,
+  GraduationCap,
+  Award,
 } from "lucide-react";
 
 import { useTheme } from "../../context/ThemeContext";
@@ -31,6 +33,8 @@ const iconMap = {
   BriefcaseBusiness,
   FolderKanban,
   Mail,
+  GraduationCap,
+  Award,
 };
 
 export default function Navbar() {
