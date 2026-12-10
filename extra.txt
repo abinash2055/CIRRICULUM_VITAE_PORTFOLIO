@@ -1,0 +1,52 @@
+Experience data 
+
+    // 1 PERCOID IT COMPANY
+        {
+        id: 1,
+        companyName: "PERCOID IT Solutions",
+        companyLogo: "/experience/percoid.png",
+        companyLocation: "Lalitpur, Nepal",
+
+        jobTitle: "AI / Full Stack Engineer",
+        period: "December 2026 – Present",
+        jobType: "Full-time",
+
+        // Just write URL if you found it otherwise leave blank
+        companyWebsite: "https://percoidit.com/",
+
+        linkedin: "https://www.linkedin.com/company/percoid-it-solutions/",
+        facebook: "https://www.facebook.com/PercoidIT",
+
+        jobDescription:
+        "Working as an AI / Full Stack Engineer, developing modern web applications and intelligent software solutions by combining full-stack development with Artificial Intelligence, Machine Learning, and Large Language Model technologies.",
+
+        workDescription:
+        "Contributing to end-to-end software development, building frontend and backend applications, integrating AI-powered features, and exploring advanced AI technologies such as  LLMs, Retrieval-Augmented Generation (RAG), vector databases, and Agentic AI systems.",
+
+        responsibilities: [
+        "Develop and maintain scalable, responsive, and user-friendly full-stack web applications.",
+        "Build frontend interfaces, backend services, RESTful APIs, and database integrations.",
+        "Develop and integrate AI/ML-powered features using Python and modern AI technologies.",
+        "Implement LLM integrations, prompt engineering, and Retrieval-Augmented Generation (RAG) pipelines.",
+        "Work with vector databases, semantic search, and Agentic AI workflows.",
+        "Collaborate on software development, debugging, testing, and optimizing application performance.",
+        ],
+
+        technologies: [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MERN Stack",
+        "PERN Stack",
+        "Python",
+        "Machine Learning",
+        "Artificial Intelligence",
+        "LLM",
+        "RAG",
+        "Vector Database",
+        "LangChain",
+        "Agentic AI",
+        "REST API",
+        "Database Management",
+        ]
+        }

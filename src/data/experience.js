@@ -8,7 +8,8 @@ const experienceData = {
   },
 
   experiences: [
-    // ASI TECH COMPANY
+
+    // 2. ASI TECH COMPANY
     {
       id: 1,
       companyName: "ASI Tech",
@@ -19,7 +20,7 @@ const experienceData = {
       period: "April 2026 – August 2026",
       jobType: "Full-time",
 
-      // Just write URL if you found it
+      // Just write URL if you found it otherwise leave blank
       companyWebsite: "",
 
       linkedin: "https://www.linkedin.com/company/technology-asi/posts/?feedView=all",
@@ -52,7 +53,7 @@ const experienceData = {
       ],
     },
 
-    // ROBUST INFORMATION TECHNOLOGY COMPANY
+    // 3. ROBUST INFORMATION TECHNOLOGY COMPANY
     {
       id: 2,
       companyName: "Robust Information Technology",
@@ -63,7 +64,7 @@ const experienceData = {
       period: "September 2024 – December 2024",
       jobType: "Full-time",
 
-      // Just write URL if you found it
+      // Just write URL if you found it otherwise leave blank
       companyWebsite: "",
 
       linkedin: "https://www.linkedin.com/company/robustintech/?originalSubdomain=np",

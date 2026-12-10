@@ -21,7 +21,6 @@ const educationData = {
             period: "4 years",
             status: "Graduated",
 
-            // Just uncomment it fron Education.jsx
             grade: "Value in Percentage",
 
             description:
@@ -33,7 +32,7 @@ const educationData = {
                 "Computer Networks",
                 "Software Engineering",
                 "ML / AI",
-                "OPerating Systems"
+                "Operating Systems"
             ],
 
             achievements: [
@@ -42,6 +41,7 @@ const educationData = {
                 "Completed academic projects",
             ],
 
+            // Just write URL if you found it otherwise leave blank
             institutionWebsite: "https://www.kecktm.edu.np/",
             facebook: "https://www.facebook.com/keckalimatiofficial",
             instagram: "https://www.instagram.com/kecktm/",
@@ -83,6 +83,7 @@ const educationData = {
                 "Gained knowledge of biological and mathematical concepts",
             ],
 
+            // Just write URL if you found it otherwise leave blank
             institutionWebsite: "https://prasadi.edu.np/",
             facebook: "https://www.facebook.com/prasadiacademynepal",
             instagram: "https://www.instagram.com/prasadi.academy/",
@@ -120,6 +121,7 @@ const educationData = {
                 "Built analytical and problem-solving skills",
             ],
 
+            // Just write URL if you found it otherwise leave blank
             institutionWebsite: "https://epsschool.edu.np/",
             facebook: "https://www.facebook.com/epsschoolofficial",
             instagram: "",
@@ -157,7 +159,8 @@ const educationData = {
                 "Built foundational communication and social skills",
             ],
 
-            institutionWebsite: "https://example.com",
+            // Just write URL if you found it otherwise leave blank
+            institutionWebsite: "",
             facebook: "https://www.facebook.com/mcpsschool",
             instagram: "",
             contact: [
