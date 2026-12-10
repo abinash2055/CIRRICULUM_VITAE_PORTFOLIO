@@ -12,7 +12,14 @@ import {
   CheckCircle2,
   ArrowUpRight,
   Medal,
+  Phone,
 } from "lucide-react";
+
+import {
+  FaFacebookF,
+  FaInstagram,
+  FaLinkedinIn
+} from "react-icons/fa";
 
 import { useTheme } from "../../../context/ThemeContext";
 import educationData from "../../../data/education";
@@ -377,7 +384,7 @@ const Education = () => {
                         )}
 
                         {/* Institution Website */}
-                        {education.institutionWebsite && (
+                        {/* {education.institutionWebsite && (
                           <a
                             href={education.institutionWebsite}
                             target="_blank"
@@ -387,7 +394,104 @@ const Education = () => {
                             Visit Institution
                             <ArrowUpRight className="h-4 w-4" />
                           </a>
-                        )}
+                        )} */}
+
+
+                        {/* Institution Website & Social Links */}
+                        <div className="relative mt-5 flex flex-wrap items-center gap-2">
+
+                          {/* Institution Website */}
+                          {education.institutionWebsite && (
+                            <a
+                              href={education.institutionWebsite}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className={`inline-flex items-center gap-2 rounded-xl border px-3 py-2.5 text-xs font-semibold transition-all duration-300 hover:-translate-y-1 ${isDark
+                                ? "border-violet-400/20 bg-violet-500/10 text-violet-300 hover:border-violet-400/50 hover:bg-violet-500/20"
+                                : "border-violet-200 bg-violet-50 text-violet-700 hover:border-violet-300 hover:bg-violet-100"
+                                }`}
+                            >
+                              <Building2 className="h-4 w-4" />
+                              Visit Institution
+                              <ArrowUpRight className="h-3.5 w-3.5" />
+                            </a>
+                          )}
+
+                          {/* Facebook */}
+                          {education.facebook && (
+                            <a
+                              href={education.facebook}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              aria-label="Facebook"
+                              title="Facebook"
+                              className={`flex h-10 w-10 items-center justify-center rounded-xl border transition-all duration-300 hover:-translate-y-1 ${isDark
+                                ? "border-white/10 bg-white/5 text-blue-400 hover:border-blue-400/50 hover:bg-blue-500/15"
+                                : "border-slate-200 bg-slate-50 text-blue-600 hover:border-blue-300 hover:bg-blue-50"
+                                }`}
+                            >
+                              <FaFacebookF className="h-4 w-4" />
+                            </a>
+                          )}
+
+                          {/* Instagram */}
+                          {education.instagram && (
+                            <a
+                              href={education.instagram}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              aria-label="Instagram"
+                              title="Instagram"
+                              className={`flex h-10 w-10 items-center justify-center rounded-xl border transition-all duration-300 hover:-translate-y-1 ${isDark
+                                ? "border-white/10 bg-white/5 text-pink-400 hover:border-pink-400/50 hover:bg-pink-500/15"
+                                : "border-slate-200 bg-slate-50 text-pink-600 hover:border-pink-300 hover:bg-pink-50"
+                                }`}
+                            >
+                              <FaInstagram className="h-4 w-4" />
+                            </a>
+                          )}
+
+                          {/* LinkedIn */}
+                          {education.linkedIn && (
+                            <a
+                              href={education.linkedIn}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              aria-label="LinkedIn"
+                              title="LinkedIn"
+                              className={`flex h-10 w-10 items-center justify-center rounded-xl border transition-all duration-300 hover:-translate-y-1 ${isDark
+                                ? "border-white/10 bg-white/5 text-sky-400 hover:border-sky-400/50 hover:bg-sky-500/15"
+                                : "border-slate-200 bg-slate-50 text-sky-600 hover:border-sky-300 hover:bg-sky-50"
+                                }`}
+                            >
+                              <FaLinkedinIn className="h-4 w-4" />
+                            </a>
+                          )}
+
+                          {/* Contact Numbers */}
+                          {(Array.isArray(education.contact)
+                            ? education.contact
+                            : education.contact
+                              ? [education.contact]
+                              : []
+                          ).map((number, phoneIndex) => (
+                            <a
+                              key={phoneIndex}
+                              href={`tel:${number.replace(/[^\d+]/g, "")}`}
+                              aria-label={`Call ${number}`}
+                              title={number}
+                              className={`inline-flex items-center gap-2 rounded-xl border px-3 py-2.5 text-xs font-semibold transition-all duration-300 hover:-translate-y-1 ${isDark
+                                ? "border-white/10 bg-white/5 text-emerald-400 hover:border-emerald-400/50 hover:bg-emerald-500/15"
+                                : "border-slate-200 bg-slate-50 text-emerald-600 hover:border-emerald-300 hover:bg-emerald-50"
+                                }`}
+                            >
+                              <Phone className="h-4 w-4 shrink-0" />
+                              <span>{number}</span>
+                            </a>
+                          ))}
+
+                        </div>
+
                       </motion.article>
                     </div>
                   </motion.div>

@@ -8,9 +8,9 @@ const educationData = {
     },
 
     educations: [
+        // KEC College
         {
             id: 1,
-
             institutionName: "Tribhuvan University",
             institutionLogo: "/education/kec.png",
             institutionLocation: "Kathmandu, Nepal",
@@ -43,10 +43,18 @@ const educationData = {
             ],
 
             institutionWebsite: "https://www.kecktm.edu.np/",
+            facebook: "https://www.facebook.com/keckalimatiofficial",
+            instagram: "https://www.instagram.com/kecktm/",
+            contact: [
+                "+977-01-5372833",
+                "+977-01-5372653",
+                "+977-01-5302239"
+            ],
         },
+
+        // Prasadi Academy
         {
             id: 2,
-
             institutionName: "Prasadi Academy",
             institutionLogo: "/education/prasadi.png",
             institutionLocation: "Lalitpur, Nepal",
@@ -76,10 +84,15 @@ const educationData = {
             ],
 
             institutionWebsite: "https://prasadi.edu.np/",
+            facebook: "https://www.facebook.com/prasadiacademynepal",
+            instagram: "https://www.instagram.com/prasadi.academy/",
+            linkedIn: "https://www.linkedin.com/school/prasadi-academy-secondary-school/",
+            contact: "+977-01-5430562",
         },
+
+        // NK Singh Memorial EPS School
         {
             id: 3,
-
             institutionName: "National Examination Board",
             institutionLogo: "/education/eps.png",
             institutionLocation: "Kathmandu, Nepal",
@@ -108,10 +121,14 @@ const educationData = {
             ],
 
             institutionWebsite: "https://epsschool.edu.np/",
+            facebook: "https://www.facebook.com/epsschoolofficial",
+            instagram: "",
+            contact: "+977-01-4472541",
         },
+
+        // MCPS School
         {
             id: 4,
-
             institutionName: "Manank Prasadi School",
             institutionLogo: "/education/manank.png",
             institutionLocation: "Kathmandu, Nepal",
@@ -141,8 +158,15 @@ const educationData = {
             ],
 
             institutionWebsite: "https://example.com",
+            facebook: "https://www.facebook.com/mcpsschool",
+            instagram: "",
+            contact: [
+                "+977-01-4991512",
+                "+977-01-4991040"
+            ],
         },
     ],
 };
 
 export default educationData;
+

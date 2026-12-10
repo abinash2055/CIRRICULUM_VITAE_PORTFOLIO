@@ -8,25 +8,21 @@ const experienceData = {
   },
 
   experiences: [
+    // ASI TECH COMPANY
     {
       id: 1,
-
       companyName: "ASI Tech",
       companyLogo: "/experience/asitech.png",
       companyLocation: "Lalitpur, Nepal",
 
       jobTitle: "Junior Software Developer",
-
       period: "April 2026 – August 2026",
-
       jobType: "Full-time",
 
       // Just write URL if you found it
       companyWebsite: "",
 
       linkedin: "https://www.linkedin.com/company/technology-asi/posts/?feedView=all",
-
-      // Just write URL if you found it
       facebook: "",
 
       jobDescription:
@@ -55,25 +51,22 @@ const experienceData = {
         "Langchain",
       ],
     },
-    
+
+    // ROBUST INFORMATION TECHNOLOGY COMPANY
     {
       id: 2,
-
       companyName: "Robust Information Technology",
       companyLogo: "/experience/robust.png",
       companyLocation: "Kathmandu, Nepal",
 
       jobTitle: "Laravel Developer",
-
       period: "September 2024 – December 2024",
-
       jobType: "Full-time",
 
       // Just write URL if you found it
       companyWebsite: "",
 
       linkedin: "https://www.linkedin.com/company/robustintech/?originalSubdomain=np",
-
       facebook: "https://www.facebook.com/robustinformationtechnology/",
 
       jobDescription:
